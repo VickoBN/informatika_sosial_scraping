@@ -2,7 +2,7 @@ import streamlit as st
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
-MODEL_ID = "usernamekamu/sentimen-playstore-indobert"
+MODEL_ID = "vickobn/informatika_sosial_scraping"
 
 @st.cache_resource
 def load_model():
